@@ -1,9 +1,9 @@
 cask "homebase" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.12.0"
-  sha256 arm:   "27126e69868efbc15b2c08990f14d48af8231b91b5f36cf3ef7bd61499be0300",
-         intel: "1dca8ec4355e38fa1c492f21aabde4525c064da48dba4de2115f8cb28f8662e6"
+  version "0.13.0"
+  sha256 arm:   "250917c8ab42d7885dba1924bb2abcb1d3199dd90d636b9de60af60506ffda2f",
+         intel: "68bfa6006b9ecc22abb21a25eb8c4b077bbfd9936726bae0bc5f339096fd91c0"
 
   url "https://github.com/semenov/homebase/releases/download/v#{version}/homebase_darwin_#{arch}.tar.gz"
   name "homebase"
